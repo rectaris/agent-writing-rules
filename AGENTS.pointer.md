@@ -7,6 +7,6 @@
 - 日本語の文章を書く・直すときは、スキル `japanese-writing-knowhow` を使う。
 
 前提の決まりと出す前の確認5項目は、スキル `cognitive-load-reporting` の「すべての文章に適用する決まり」に含まれる。
-スキルが使えない環境では、正本の `AGENTS.snippet.md` を読んでから書くこと。
-正本は https://github.com/rectaris/agent-writing-rules にある。
+スキルが使えない環境では、元のリポジトリにある `AGENTS.snippet.md` を読んでから書くこと。
+元のリポジトリは https://github.com/rectaris/agent-writing-rules である。
 <!-- /agent-writing-rules:AGENTS.pointer.md -->
