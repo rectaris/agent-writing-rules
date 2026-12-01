@@ -39,7 +39,7 @@ npx skills add rectaris/agent-writing-rules
 製品によっては、参照先のファイルを自動で読み込む指定ができます。その場合は、参照の指示より確実です。
 
 - Claude Code: `CLAUDE.md` に `@AGENTS.md` と書くと、`AGENTS.md` の中身が取り込まれます。
-- OpenCode: 設定ファイル `opencode.json` の `instructions` に、ファイルの場所や URL を書くと、その内容が読み込まれます。正本の URL を直接書くこともできます。
+- OpenCode: 設定ファイル `opencode.json` の `instructions` に、ファイルの場所や URL を書くと、その内容が読み込まれます。このリポジトリの URL を直接書くこともできます。
 
 ### 4. スキルが使えない環境（予備）
 
