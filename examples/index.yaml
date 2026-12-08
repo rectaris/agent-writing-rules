@@ -1,0 +1,24 @@
+# 実例集の索引。1件を1レコードとする。
+# 項目の意味と増やし方は examples/README.md に書いてある。
+examples:
+  - id: paraphrase-2026-12-plan574-two-prompts
+    type: paraphrase
+    scene: 手順の提示
+    file: paraphrase/2026-12-plan574-two-prompts.md
+    related_rule: 言い換えを先に書く
+    status: 有効
+    keywords: [プロンプト, 診断用, 受け入れ用, 名前が似たもの]
+  - id: reference-2026-12-prompt-file-link
+    type: reference
+    scene: 報告
+    file: reference/2026-12-prompt-file-link.md
+    related_rule: 参照するものの示し方
+    status: 有効
+    keywords: [ファイル, リンク, 更新しました]
+  - id: premise-2026-12-plan574-pin-reapproval
+    type: premise
+    scene: 報告
+    file: premise/2026-12-plan574-pin-reapproval.md
+    related_rule: 前提の書き直し
+    status: 有効
+    keywords: [pin, 入場, 前提, 再採用]
