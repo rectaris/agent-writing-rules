@@ -914,7 +914,7 @@ Nygard型にMADR（ADRの書式の一種）由来のAlternatives（代替案）�
 
 - 公式・一次: Anthropic, [Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) — anthropic.com（2026-11-30に直接閲覧）
 - 公式・一次: Nielsen Norman Group, [Progressive Disclosure](https://www.nngroup.com/articles/progressive-disclosure/?lm=top-10-application-design-mistakes&pt=article) — nngroup.com
-- 公式・一次: Nielsen Norman Group, 4 Principles to Reduce Cognitive Load in Forms — nngroup.com
+- 公式・一次: Nielsen Norman Group, [4 Principles to Reduce Cognitive Load in Forms](https://www.nngroup.com/articles/4-principles-reduce-cognitive-load/) — nngroup.com
 - 公式・一次: Diátaxis公式 — [diataxis.fr](https://www.diataxis.fr/)／Start here
 - 公式・一次: OpenAI, Custom instructions with AGENTS.md — learn.chatgpt.com
 - 公式・一次: Google Developer Documentation Style Guide — developers.google.com
