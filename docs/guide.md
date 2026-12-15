@@ -728,7 +728,8 @@ Anthropic公式の説明では、指示は具体的に書き、手本になる�
 ```
 ## 報告・日本語スタイル（必須）
 - 返答と報告は日本語。報告は指定テンプレート（結論／要判断［ある場合のみ］／未確認・問題／次／詳細リンク）の型で書く。固定の要約欄は置かない。
-- 出力前に、出す前の確認5項目を行う。その中でも、意味の取り違えを防ぐ3点は必ず確認する: (1)行為者・対象・時点の曖昧さがないか、(2)事実と推定を混同していないか、(3)未確認事項が欠落していないか。
+- 出力前に、出す前の確認5項目を行う: (1)目的と行為（結論と必要な行動が分かるか。行為者・行為・対象・時点が明確か）、(2)言葉と前提（概念の説明、なじみの薄い言葉の言い換え、前提の書き直し、聞き返されそうな箇所の先回りの言い換え）、(3)根拠と未確認（事実と推定の区別、選択肢や数字の理由、未確認事項と判断への影響）、(4)内容（過程の説明など目的に不要な内容の除去）、(5)見た目と理解（改行と空白行、表や図を使う条件、参照への名前とリンク）。
+- その中でも、意味の取り違えを防ぐ3点は必ず確認する: (1)行為者・対象・時点の曖昧さがないか、(2)事実と推定を混同していないか、(3)未確認事項が欠落していないか。
 - 参考の目安（強制ではない）: 一文60字程度、一文一義、結論を文頭・段落頭に置く。二重否定・受動態の連発・冗長表現（「〜を行う」等）は避ける。
 - プロジェクト固有の言葉は、用語集を作らず、そのプロジェクト自身の文書にある定義をもとに、日常の言葉での言い換えを添える。
 - 良い例: 「ビルドが成功しました。判断が必要です: A（推奨、理由: …）かBか。」
@@ -911,22 +912,22 @@ Nygard型にMADR（ADRの書式の一種）由来のAlternatives（代替案）�
 
 ### 一次／公式
 
-- 公式・一次: Anthropic, Effective context engineering for AI agents — anthropic.com（2026-11-30に直接閲覧）
-- 公式・一次: Nielsen Norman Group, Progressive Disclosure — nngroup.com
+- 公式・一次: Anthropic, [Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) — anthropic.com（2026-11-30に直接閲覧）
+- 公式・一次: Nielsen Norman Group, [Progressive Disclosure](https://www.nngroup.com/articles/progressive-disclosure/?lm=top-10-application-design-mistakes&pt=article) — nngroup.com
 - 公式・一次: Nielsen Norman Group, 4 Principles to Reduce Cognitive Load in Forms — nngroup.com
-- 公式・一次: Diátaxis公式 — diataxis.fr／Start here
+- 公式・一次: Diátaxis公式 — [diataxis.fr](https://www.diataxis.fr/)／Start here
 - 公式・一次: OpenAI, Custom instructions with AGENTS.md — learn.chatgpt.com
 - 公式・一次: Google Developer Documentation Style Guide — developers.google.com
 - 標準: JTF日本語標準スタイルガイド — 第1.1版PDF
-- 公式・一次: Canonical, Diátaxis採用ブログ — canonical.com
+- 公式・一次: Canonical, [Diátaxis採用ブログ](https://canonical.com/blog/diataxis-a-new-foundation-for-canonical-documentation) — canonical.com
 
 ### 準一次／ツール公式・解説
 
 - 準一次: Graphite, Ten reasons to try Graphite — graphite.com
 - 準一次: Atlan, SKILL.md Structure Guide — atlan.com
 - 準一次: Sanity, Progressive disclosure in agent context — sanity.io（2026-11-05更新表記）
-- 準一次: Otter.ai, How to Write an Executive Summary — otter.ai
-- 準一次: BidManagement, Bottom Line Up Front — bidmanagement.net
+- 準一次: Otter.ai, [How to Write an Executive Summary](https://otter.ai/blog/how-to-write-an-executive-summary) — otter.ai
+- 準一次: BidManagement, [Bottom Line Up Front](https://bidmanagement.net/bottom-line-up-front/) — bidmanagement.net
 
 ### 日本語の実践記事（ブログ／Qiita／Zenn／note）
 
@@ -948,17 +949,17 @@ Nygard型にMADR（ADRの書式の一種）由来のAlternatives（代替案）�
 ### 英語の実践記事（ブログ）
 
 - 実践ブログ: Reviewer Fatigue: When Agents Write More Code Than Humans Can Read — dsanchezcr.com
-- 実践ブログ: AI Made Code Cheap and Review Expensive — ayhan.dev
-- 実践ブログ: Optimizing Pull Request Reviews — dev.to
+- 実践ブログ: [AI Made Code Cheap and Review Expensive](https://ayhan.dev/en/posts/ai-assisted-coding-burnout-review-load/) — ayhan.dev
+- 実践ブログ: [Optimizing Pull Request Reviews](https://dev.to/denlava/optimizing-pull-request-reviews-balancing-code-volume-and-efficiency-in-ai-assisted-development-413n) — dev.to
 - 実践ブログ: Context Switching in the Age of AI Agents — tedfactory.com
 - 実践ブログ: Context Switching: The Hidden Cost — 4dayweek.io
-- 実践ブログ: ADR Template（Nygard／MADR系の整理）— shiftquality.com／dev.to
+- 実践ブログ: [ADR Template（Nygard／MADR系の整理）](https://www.shiftquality.com/post/architecture-decision-record-adr-template) — shiftquality.com／dev.to
 - 実践ブログ: Design docs & RFCs that get approved — codeyashu.github.io
 - 実践ブログ: Write a design doc (Skill) — theskillvault.ai
 - 実践ブログ: Architecture RFC Diagram Skill — skills.lc
 - 実践ブログ: Claude Code Best Practices検証 — fastero.com
 - 講義資料: Amazon 6-pager講義資料 — github.com
-- 解説: Cognitive Load解説 — Technical Writing KB／Darlene Technical Writing／fixmyslop
+- 解説: Cognitive Load解説 — [Technical Writing KB](https://vaishvanara.github.io/techwritingkb/technical-writing/cognitive-load/)／[Darlene Technical Writing](https://www.darlotechnicalwriting.com/blog/the-psychology-of-technical-writing-mastering-the-art-of-communication)／[fixmyslop](https://github.com/bihanikeshav/fixmyslop/blob/HEAD/docs/design-research/cognitive-load.md)
 
 ## 参考資料: 他のエンジニアの実践（2024–2026）
 
